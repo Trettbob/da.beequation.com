@@ -5,7 +5,47 @@
     <link>https://da.beequation.com/blog/</link>
     <description>Nyheder, matematikidéer og nye vejledninger fra Beequation.</description>
     <language>da</language>
-    <lastBuildDate>Mon, 12 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 06 Nov 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://da.beequation.com/blog/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Gang tocifrede tal i hovedet: fire metoder med facit</title>
+      <link>https://da.beequation.com/learn/multiply-two-digit-numbers-mentally.html?utm_source=rss</link>
+      <pubDate>Fri, 06 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Lær at gange tocifrede tal i hovedet med opdeling, afrunding, halvt og dobbelt samt kvadrattal. Gennemregnede eksempler og otte øvelser med facit.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://da.beequation.com/learn/multiply-two-digit-numbers-mentally.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Matematikgåder til elever, der er færdige: 0.–6. klasse med facit</title>
+      <link>https://da.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html?utm_source=rss</link>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Syv matematikopgaver til elever, der bliver hurtigt færdige. Opgavekort til 0.–6. klasse med hjælp, ekstra udfordringer og forklaret facit.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://da.beequation.com/learn/teachers/maths-puzzles-for-early-finishers.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Gratis tilgængelige matematikopgaver: stor skrift og punktskrift</title>
+      <link>https://da.beequation.com/learn/accessible-maths-worksheets.html?utm_source=rss</link>
+      <pubDate>Fri, 30 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Vælg gratis matematikopgaver med stor skrift, læsevenligt layout, dansk punktskrift, taktile billeder eller EPUB. Få hjælp til format, print og facit.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://da.beequation.com/learn/accessible-maths-worksheets.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
+    <item>
+      <title>Bliv hurtigere til hovedregning: metoder og øvelser for voksne</title>
+      <link>https://da.beequation.com/learn/get-faster-at-mental-maths.html?utm_source=rss</link>
+      <pubDate>Fri, 23 Oct 2026 00:00:00 +0000</pubDate>
+      <description>Træn hovedregning med opdeling, afrunding og halvt og dobbelt. Få en daglig rutine på fem minutter og ti opgaver med forklaret facit.</description>
+      <dc:creator>Lee Trett</dc:creator>
+      <guid isPermaLink="true">https://da.beequation.com/learn/get-faster-at-mental-maths.html</guid>
+      <enclosure url="https://beequation.com/assets/og-image.png" length="55579" type="image/png" />
+      <media:content url="https://beequation.com/assets/og-image.png" medium="image" />
+    </item>
   </channel>
 </rss>
